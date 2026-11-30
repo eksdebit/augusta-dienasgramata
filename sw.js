@@ -1,6 +1,6 @@
 // App shell cache. Data always comes live from the database; only the app files are cached.
-const CACHE = "cukurins-v32";
-const SHELL = ["./", "index.html", "app.css?v=32", "app.js?v=32", "config.js?v=32", "manifest.webmanifest",
+const CACHE = "cukurins-v33";
+const SHELL = ["./", "index.html", "app.css?v=33", "app.js?v=33", "config.js?v=33", "manifest.webmanifest",
   "vendor/supabase-2.45.4.js", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png"];
 
 self.addEventListener("install", e => {

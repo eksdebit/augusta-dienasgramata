@@ -206,6 +206,8 @@ body.typing .dock{padding-bottom:8px}
 .sheet-bg{overscroll-behavior:contain}
 body.locked{position:fixed;left:0;right:0;overflow:hidden}
 .prev{border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+/* the sheet scrolls as a whole: children must keep their full height, not shrink and clip */
+.sheet>*{flex-shrink:0}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .grid .full{grid-column:1/-1}
 .choice{display:flex;flex-direction:column;gap:8px}
